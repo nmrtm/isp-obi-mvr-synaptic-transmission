@@ -1,0 +1,16 @@
+# Direct dependencies for the Python migration update
+# Tested locally with Python 3.12.5
+
+# Scientific computing
+numpy
+scipy
+matplotlib
+h5py
+seaborn
+
+# Replacement for scipy.weave
+numba
+
+# TM model fitting
+deap
+bluepyopt
